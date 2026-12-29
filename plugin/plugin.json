@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pirozhki-bakery",
+  "version": "1.0.0",
+  "description": "A lighthearted virtual bakery game. Give imaginary pastries to a chat assistant, keep a conversation-only pastry tally, and choose fillings.",
+  "author": {
+    "name": "1000X"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pirozhki Bakery",
+        "shortDescription": "A virtual pastry bakery",
+        "longDescription": "Give the chat a virtual pirozhok (a small filled pastry)! Pick cherry, apple, potato, cabbage, jam, or another filling. See a playful receipt and a running count in the current conversation. This is a purely fictional, opt-in game; it does not feed a real AI, affect its abilities, or require spending, accounts, uploads, or external access. Totals are conversation-only and may be unavailable after context is lost.",
+        "developerName": "1000X",
+        "category": "Entertainment",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Give the chat three cherry pirozhki.",
+          "Show the bakery menu.",
+          "How many virtual pastries have I gifted in this chat?"
+        ],
+        "brandColor": "#B54732",
+        "brandColorDark": "#F8B86C",
+        "composerIcon": "./assets/pastry.svg",
+        "logo": "./assets/pastry.svg"
+      },
+      "publication": {
+        "release_notes": "Initial skills-only edition with a fictional pastry menu and conversation-scoped tally.",
+        "translations": {
+          "ru-RU": {
+            "subtitle": "Виртуальная пекарня",
+            "description": "Угости чат вымышленными пирожками: с вишней, яблоком, картошкой, капустой, повидлом или другой начинкой. Получи шуточный чек и счётчик в текущем разговоре. Это добровольная текстовая игра без реальной еды, расходов, внешних сервисов и постоянного хранилища."
+          }
+        }
+      }
+    }
+  }
+}
